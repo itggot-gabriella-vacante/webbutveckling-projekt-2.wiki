@@ -1,3 +1,17 @@
+### 28/12
+Vad gjorde jag?
+* Ändrade förstasidan
+* Lade till en timer
+
+Vad gick bra?
+* Fick fram timern utan problem
+* Löste en del av problemen som uppstod
+
+Vad hade jag för problem?
+* jag trodde att html-filen inte kopplades till css-filen, upptäckte sedan att det inte var rätt sida som visades i webbläsaren
+* css-filen kunde inte hitta en jpg-fil, åtgärdade inte detta problemet idag utan löste det preliminärt genom att använda en färg som bakgrund istället för bilden.
+
+
 ### 20/12
 Vad gjorde jag?
 * Ritade om skiss
