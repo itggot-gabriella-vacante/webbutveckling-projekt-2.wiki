@@ -1,7 +1,26 @@
+### 3/1
+Vad gjorde jag?
+
+Vad gick bra?
+
+Vad hade jag för problem?
+
+
+### 30/12
+Vad gjorde jag?
+* Lade till snöfall med hjälp av en yt-video
+* Ändrade slutdatumet på timern så det stämmer
+
+Vad gick bra?
+* Även fast koden inte var min förstod jag den och kunde ändra det jag inte var nöjd med, t.ex färgen på snöflingorna
+
+Vad hade jag för problem?
+-
+
 ### 28/12
 Vad gjorde jag?
 * Ändrade förstasidan
-* Lade till en timer
+* Lade till en timer med hjälp av en yt-video
 
 Vad gick bra?
 * Fick fram timern utan problem
