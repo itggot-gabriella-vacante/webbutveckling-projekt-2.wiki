@@ -17,8 +17,11 @@ Vad hade jag för problem?
 
 * Jag lyckades inte få texten i klassen "nameheader" i mitten på både mobil- och datorverisionen. Jag löste detta temporärt genom att använda margin-top samt margin-left för att få den i mitten av mobilverisionen.
 
+* Jag försökte ändra fonten i klassen "nameheader" men misslyckades
+
 Vad ska jag (förhoppningsvis) göra nästa gång?
 * Få texten i klassen "nameheader" att hamna i mitten oavsett vilken webbläsare som används
+* Ändra fonten i "nameheader"
 * Skapa en meny med hjälp av js
 
 
