@@ -1,5 +1,5 @@
 ### 9/1
-##Vad gjorde jag?
+## Vad gjorde jag?
 * Skapade en ny htmlfil (home_page.html)
 * Skapade en länk i first_page.html som leder till home_page.html samt designade denna länk i css
 * Skapade klassen "constanthader" i home_page.html
