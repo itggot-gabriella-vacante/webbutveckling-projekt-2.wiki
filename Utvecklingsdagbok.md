@@ -1,5 +1,30 @@
-### 17/1
+### 24/1
+* Lade till ett kryss när menyn är öppen för att förenkla stängning av den på samma sätt jag lade till menyknappen
+* Jag croppade och storleksändrade en bild i photoshop
+* Ändrade backgrundsfärg på menyn och home_page.html för att lättare kunna se hur det slutgiltliga resultatet ska se ut
+* Lade in den photoshoppade bilden i html och centrerade den i css genom att skapa ett parent-element och använda flex
+* Försökte lägga till början på en länk men misslyckades med att centrera den över bilden
+* Gjorde om texten i headern till en länk och designade den så att den skulle se likadan ut även när man har klickat på den. Jag tog även bort underlinen som är default.
 
+Vad gick bra?
+Lyckades med att lägga till 
+
+Vad hade jag för problem?
+* Misslyckades med att centrera en klass över en bild
+* Hade problem med att få länken att vara svart även när man klickat på den istället för lila men löste detta med hjälp från lärare.
+
+
+### 17/1
+Vad gjorde jag?
+* Fick texten i klassen "nameheader" att hamna i mitten oavsett vilken webbläsare som används genom att sätta text-align: center;
+* Ändrade fonten i "nameheader" till Contrail One med hjälp av google fonts efter att jag testat med flera olika fonter för att hitta en bra
+* Skapade en meny med hjälp av js och ett tidigare projekt.
+
+Vad gick bra?
+* Jag lyckades lösa de problem som uppkom och förhindrade mig
+
+Vad hade jag för problem?
+* Jag kom inte ihåg hur man kodade en fungerande menyknapp med js men genom att ta hjälp av tidigare projekt och en exempelsida upplagd på classroom förstod jag vad som var fel i min kod och kunde åtgärda problemen.
 
 ### 9/1
 Vad gjorde jag?
