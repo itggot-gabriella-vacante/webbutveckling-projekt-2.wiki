@@ -16,7 +16,7 @@ Vad hade jag för problem?
 
 ### 17/1
 Vad gjorde jag?
-* Fick texten i klassen "nameheader" att hamna i mitten oavsett vilken webbläsare som används genom att sätta text-align: center;
+* Fick texten i klassen "nameheader" att hamna i mitten oavsett vilken webbläsare som används genom att lägga den i en parent-klass och sedan sätta text-align: center;
 * Ändrade fonten i "nameheader" till Contrail One med hjälp av google fonts efter att jag testat med flera olika fonter för att hitta en bra
 * Skapade en meny med hjälp av js och ett tidigare projekt.
 
