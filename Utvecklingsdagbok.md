@@ -1,10 +1,32 @@
+### 27/1
+Vad gjorde jag?
+* Lade till pseudoklasser för flera element i desktop-versionen med media query
+* Gjorde om innehållet i menyn till länkar
+
+### 26/1
+Vad gjorde jag?
+* Lade till bilder som blivit redigerade i Photoshop för att kunna ta upp hela bredd i mobil-versionen
+* Skapade och centrerade länkar över bilderna
+* Skapade innehåll i menyn och centrerade det
+* Importerade och ändrade font för innehållet i menyn
+* Lade till en favicon i båda htmlfilerna
+* Beskar och ändrade bildstorlek på flera bilder för att sedan skapa element och lägga in bilderna i css
+
+Vad gick bra?
+* Jag har haft svårigheter att lägga länken över bilden tidigare men jag flyttade bilderna till css och då fungerade det
+
+Vad hade jag för problem?
+* En av bilderna och en länk syntes när menyn var öppen. Jag trodde det hade någonting med position att göra men upptäckte sedan att jag var tvungen att sätta högt z-index på menyn
+* Jag skapade ett grid-system men fick inte propertyn grid-area att fungera
+
 ### 24/1
+Vad gjorde jag?
 * Lade till ett kryss när menyn är öppen för att förenkla stängning av den på samma sätt jag lade till menyknappen
-* Jag croppade och storleksändrade en bild i photoshop
+* Jag beskar och storleksändrade en bild i photoshop
 * Ändrade backgrundsfärg på menyn och home_page.html för att lättare kunna se hur det slutgiltliga resultatet ska se ut
 * Lade in den photoshoppade bilden i html och centrerade den i css genom att skapa ett parent-element och använda flex
 * Försökte lägga till början på en länk men misslyckades med att centrera den över bilden
-* Gjorde om texten i headern till en länk och designade den så att den skulle se likadan ut även när man har klickat på den. Jag tog även bort underlinen som är default.
+* Gjorde om texten i headern till en länk och designade den så att den skulle se likadan ut även när man har klickat på den. Jag tog även bort linjen under som är default.
 
 Vad gick bra?
 Lyckades med att lägga till 
