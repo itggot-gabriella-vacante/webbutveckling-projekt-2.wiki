@@ -2,6 +2,18 @@
 Vad gjorde jag?
 * Lade till pseudoklasser för flera element i desktop-versionen med media query
 * Gjorde om innehållet i menyn till länkar
+* Lade till fler bilder med länkar
+* Försökte lägga till flera saker på sidan men upptäckte att klassen "quickshop" hindrar det från att fungera
+* Skapade en ny htmlfil
+* Tog bort flera element 
+
+Vad gick bra?
+* -
+
+Vad hade jag för problem?
+* Jag fick inte grid att fungera för flera element så jag var tvungen att ta bort dem
+* Klassen "quickshop" förstör hela sidan och jag har inte tillräckligt med tid och hjälp för att veta hur jag ska fixa det, på grund av detta vet jag inte hur jag ska anpassa bilderna till desktop
+* Med hjälp av pseudoelementet "hover" satte jag opacity 0,8 på bilderna men det hamnar även på länkarna
 
 ### 26/1
 Vad gjorde jag?
